@@ -288,10 +288,10 @@
     "recordable": 0
   },
   {
-    "key": "吉吉资源",
-    "name": "吉吉资源",
+    "key": "厂长资源",
+    "name": "厂长资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/http://caiji.jjzyapi.com/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -312,18 +312,10 @@
     "recordable": 0
   },
   {
-    "key": "厂长资源",
-    "name": "厂长资源",
+    "key": "吉吉资源",
+    "name": "吉吉资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "西瓜资源",
-    "name": "西瓜资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/http://caiji.jjzyapi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -336,10 +328,26 @@
     "recordable": 0
   },
   {
+    "key": "西瓜资源",
+    "name": "西瓜资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
     "key": "猫眼资源",
     "name": "猫眼资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://api.maoyanapi.top/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "索尼资源",
+    "name": "索尼资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -352,18 +360,18 @@
     "recordable": 0
   },
   {
-    "key": "新浪资源",
-    "name": "新浪资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
     "key": "金鹰资源",
     "name": "金鹰资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://jyzyapi.com/api/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "新浪资源",
+    "name": "新浪资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -400,26 +408,10 @@
     "recordable": 0
   },
   {
-    "key": "火速资源",
-    "name": "火速资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
     "key": "红楼资源",
     "name": "红楼资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "黑料资源",
-    "name": "黑料资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -440,18 +432,26 @@
     "recordable": 0
   },
   {
-    "key": "桃花资源",
-    "name": "桃花资源",
+    "key": "黑料资源",
+    "name": "黑料资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
   {
-    "key": "CK伦理资源",
-    "name": "CK伦理资源",
+    "key": "火速资源",
+    "name": "火速资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "桃花资源",
+    "name": "桃花资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -468,6 +468,14 @@
     "name": "大奶子资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "CK伦理资源",
+    "name": "CK伦理资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -504,22 +512,6 @@
     "recordable": 0
   },
   {
-    "key": "索尼资源",
-    "name": "索尼资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "老色P资源",
-    "name": "老色P资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
     "key": "乐播资源",
     "name": "乐播资源",
     "type": 1,
@@ -532,6 +524,14 @@
     "name": "番号资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "老色P资源",
+    "name": "老色P资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   }
