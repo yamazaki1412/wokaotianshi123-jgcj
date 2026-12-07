@@ -214,24 +214,6 @@
       "type": "json"
     },
     {
-      "name": "巨量资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://api.juliang.live/api/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "厂长资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "母鸡资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
       "name": "樱花资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
       "rule": "",
@@ -244,6 +226,18 @@
       "type": "json"
     },
     {
+      "name": "母鸡资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "厂长资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
       "name": "无水印资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://api.wsyzy.net/api.php/provide/vod/at/xml",
       "rule": "",
@@ -252,6 +246,12 @@
     {
       "name": "西瓜资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "巨量资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://api.juliang.live/api/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
@@ -274,26 +274,20 @@
       "type": "json"
     },
     {
-      "name": "金鹰资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://jyzyapi.com/api/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
       "name": "新浪资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
-      "name": "极品资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/at/xml",
+      "name": "金鹰资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://jyzyapi.com/api/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
-      "name": "精品98",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://jp98.vip/api.php/provide/vod/at/xml",
+      "name": "极品资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
@@ -310,6 +304,18 @@
       "type": "json"
     },
     {
+      "name": "精品98",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://jp98.vip/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "火速资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
       "name": "红楼资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
       "rule": "",
@@ -322,26 +328,32 @@
       "type": "json"
     },
     {
-      "name": "黄色仓库",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
       "name": "黑料资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
-      "name": "火速资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/at/xml",
+      "name": "黄色仓库",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
       "name": "桃花资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "搜av资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "CK伦理资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
@@ -358,26 +370,14 @@
       "type": "json"
     },
     {
-      "name": "CK伦理资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
+      "name": "jkun资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
       "name": "奥斯卡资源",
       "url": "https://cfkua.wokaotianshi.eu.org/https://aosikazy1.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "搜av资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "jkun资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
@@ -394,14 +394,14 @@
       "type": "json"
     },
     {
-      "name": "番号资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
+      "name": "老色P资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
     {
-      "name": "老色P资源",
-      "url": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
+      "name": "番号资源",
+      "url": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     }
